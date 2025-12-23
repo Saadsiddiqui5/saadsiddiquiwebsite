@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📺 Video News - DNBC</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+    <style>
+        .video-player {
+            position: relative;
+            background: #000;
+            border-radius: 15px;
+            overflow: hidden;
+            aspect-ratio: 16/9;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        
+        .video-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, #1A2A5B, #E63946);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .video-overlay:hover {
+            background: linear-gradient(45deg, #E63946, #1A2A5B);
+        }
+        
+        .play-button {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: #1A2A5B;
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+        
+        .play-button:hover {
+            transform: scale(1.1);
+            background: white;
+        }
+        
+        .video-thumbnail {
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .video-thumbnail:hover {
+            transform: scale(1.05);
+        }
+        
+        .video-duration {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+        
+        .video-category {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: linear-gradient(45deg, #E63946, #FF6B6B);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        
+        .trending-video {
+            border: 3px solid #FFD700;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+        
+        .video-stats {
+            display: flex;
+            gap: 15px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .channel-info {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .channel-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #1A2A5B, #E63946);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><i class="fas fa-broadcast-tower me-2"></i>DNBC</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="world.html">Today in World</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sports.html">Sports</a></li>
+                    <li class="nav-item"><a class="nav-link" href="business.html">Business</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cities.html">Top Cities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="live.html">🔴 Live</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="video.html">📺 Videos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header with Date/Time -->
+    <header class="header-info bg-dark text-white py-2 mt-5 pt-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6"><span id="current-datetime"></span></div>
+                <div class="col-md-6 text-end">
+                    <span class="badge bg-info me-3">📺 HD Quality</span>
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-5" style="background: linear-gradient(135deg, #1A2A5B 0%, #E63946 100%); color: white;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="display-3 fw-bold mb-4">📺 DNBC Video News</h1>
+                <p class="lead">Watch breaking news, exclusive interviews, and in-depth analysis from our global network of correspondents</p>
+                <div class="d-flex justify-content-center gap-4 flex-wrap mt-4">
+                    <div class="badge bg-light text-dark p-3 rounded-pill">
+                        <i class="fas fa-play me-2"></i>🎬 HD Videos
+                    </div>
+                    <div class="badge bg-light text-dark p-3 rounded-pill">
+                        <i class="fas fa-clock me-2"></i>⏱️ Live Updates
+                    </div>
+                    <div class="badge bg-light text-dark p-3 rounded-pill">
+                        <i class="fas fa-globe me-2"></i>🌍 Global Coverage
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Video -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="mb-4">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-danger">🔴 FEATURED</span>
+                            <span class="badge bg-warning text-dark">🏆 Most Watched</span>
+                        </div>
+                        <div class="video-player" id="main-player">
+                            <div class="video-overlay" onclick="playVideo('main')">
+                                <div class="play-button">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">DN</div>
+                        <div>
+                            <h6 class="mb-1">DNBC News</h6>
+                            <small class="text-muted">📅 Published 2 hours ago</small>
+                        </div>
+                        <button class="btn btn-outline-primary btn-sm ms-auto">📺 Subscribe</button>
+                    </div>
+                    <h3 class="mb-3">🌍 Global Climate Summit: Historic Agreement Reached</h3>
+                    <p class="lead">World leaders have reached a groundbreaking climate agreement that will reshape global environmental policy for the next decade. Our exclusive coverage includes interviews with key negotiators and analysis of what this means for the future.</p>
+                    <div class="video-stats mb-4">
+                        <span><i class="fas fa-eye"></i> 👁️ 245,892 views</span>
+                        <span><i class="fas fa-thumbs-up"></i> 👍 8,432 likes</span>
+                        <span><i class="fas fa-share"></i> 📤 1,256 shares</span>
+                        <span><i class="fas fa-comment"></i> 💬 567 comments</span>
+                    </div>
+                    <div class="d-flex gap-2 mb-4">
+                        <button class="btn btn-primary"><i class="fas fa-thumbs-up me-2"></i>👍 Like</button>
+                        <button class="btn btn-outline-primary"><i class="fas fa-share me-2"></i>📤 Share</button>
+                        <button class="btn btn-outline-secondary"><i class="fas fa-download me-2"></i>💾 Save</button>
+                    </div>
+                </div>
+                
+                <!-- Video Sidebar -->
+                <div class="col-lg-4">
+                    <h5 class="mb-4">🎯 Up Next</h5>
+                    
+                    <!-- Related Videos -->
+                    <div class="mb-4">
+                        <div class="video-thumbnail mb-3" onclick="loadVideo('tech-breakthrough')">
+                            <img src="https://via.placeholder.com/300x180/333333/FFFFFF?text=Tech+Breakthrough" class="img-fluid" alt="Tech Video">
+                            <div class="video-duration">8:45</div>
+                            <div class="video-category">🤖 TECH</div>
+                        </div>
+                        <h6 class="mb-2">🚀 AI Revolution: The Next Chapter</h6>
+                        <div class="video-stats mb-3">
+                            <span>👁️ 156K views</span>
+                            <span>🕐 1 day ago</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="video-thumbnail trending-video mb-3" onclick="loadVideo('sports-highlight')">
+                            <img src="https://via.placeholder.com/300x180/E63946/FFFFFF?text=Sports+Highlights" class="img-fluid" alt="Sports Video">
+                            <div class="video-duration">12:30</div>
+                            <div class="video-category">⚽ SPORTS</div>
+                        </div>
+                        <h6 class="mb-2">🏆 World Cup Final Highlights</h6>
+                        <div class="video-stats mb-3">
+                            <span>👁️ 1.2M views</span>
+                            <span>🔥 Trending</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="video-thumbnail mb-3" onclick="loadVideo('market-analysis')">
+                            <img src="https://via.placeholder.com/300x180/1A2A5B/FFFFFF?text=Market+Analysis" class="img-fluid" alt="Market Video">
+                            <div class="video-duration">15:22</div>
+                            <div class="video-category">💰 BUSINESS</div>
+                        </div>
+                        <h6 class="mb-2">📈 Market Analysis: What's Next?</h6>
+                        <div class="video-stats mb-3">
+                            <span>👁️ 89K views</span>
+                            <span>🕐 3 hours ago</span>
+                        </div>
+                    </div>
+
+                    <!-- Live Streams -->
+                    <div class="bg-light p-3 rounded mb-4">
+                        <h6 class="text-primary mb-3">🔴 Live Now</h6>
+                        <div class="d-flex align-items-center mb-2">
+                            <div class="live-indicator me-2"></div>
+                            <small><strong>🏛️ Parliament Session</strong></small>
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <div class="live-indicator me-2"></div>
+                            <small><strong>📊 Market Watch</strong></small>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <div class="live-indicator me-2"></div>
+                            <small><strong>🌤️ Weather Update</strong></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Categories -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h3 class="text-center mb-5">🎭 Browse by Category</h3>
+            
+            <!-- Category Filters -->
+            <div class="d-flex justify-content-center mb-5 flex-wrap gap-2">
+                <button class="btn btn-primary category-filter active" data-category="all">🌟 All Videos</button>
+                <button class="btn btn-outline-primary category-filter" data-category="breaking">🚨 Breaking News</button>
+                <button class="btn btn-outline-primary category-filter" data-category="politics">🏛️ Politics</button>
+                <button class="btn btn-outline-primary category-filter" data-category="technology">🤖 Technology</button>
+                <button class="btn btn-outline-primary category-filter" data-category="sports">⚽ Sports</button>
+                <button class="btn btn-outline-primary category-filter" data-category="business">💰 Business</button>
+                <button class="btn btn-outline-primary category-filter" data-category="health">🏥 Health</button>
+            </div>
+
+            <!-- Video Grid -->
+            <div class="row" id="video-grid">
+                <div class="col-lg-4 col-md-6 mb-4 video-item" data-category="breaking">
+                    <div class="video-thumbnail mb-3">
+                        <img src="https://via.placeholder.com/400x225/E63946/FFFFFF?text=Breaking+News" class="img-fluid" alt="Breaking News">
+                        <div class="video-duration">6:12</div>
+                        <div class="video-category">🚨 BREAKING</div>
+                    </div>
+                    <h6 class="mb-2">🌋 Volcanic Eruption Causes Mass Evacuations</h6>
+                    <p class="text-muted small mb-2">Emergency response teams work around the clock as thousands flee their homes...</p>
+                    <div class="video-stats">
+                        <span>👁️ 2.1M views</span>
+                        <span>🕐 30 min ago</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 video-item" data-category="politics">
+                    <div class="video-thumbnail mb-3">
+                        <img src="https://via.placeholder.com/400x225/1A2A5B/FFFFFF?text=Political+Interview" class="img-fluid" alt="Politics">
+                        <div class="video-duration">25:45</div>
+                        <div class="video-category">🏛️ POLITICS</div>
+                    </div>
+                    <h6 class="mb-2">🎤 Exclusive: Prime Minister Interview</h6>
+                    <p class="text-muted small mb-2">An in-depth conversation about upcoming policy changes and international relations...</p>
+                    <div class="video-stats">
+                        <span>👁️ 892K views</span>
+                        <span>🕐 2 hours ago</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 video-item" data-category="technology">
+                    <div class="video-thumbnail mb-3">
+                        <img src="https://via.placeholder.com/400x225/333333/FFFFFF?text=Tech+Innovation" class="img-fluid" alt="Technology">
+                        <div class="video-duration">11:30</div>
+                        <div class="video-category">🤖 TECH</div>
+                    </div>
+                    <h6 class="mb-2">🚀 Space Tourism Takes Off</h6>
+                    <p class="text-muted small mb-2">Commercial space travel becomes reality as first civilian mission launches successfully...</p>
+                    <div class="video-stats">
+                        <span>👁️ 1.5M views</span>
+                        <span>🕐 4 hours ago</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 video-item" data-category="sports">
+                    <div class="video-thumbnail mb-3">
+                        <img src="https://via.placeholder.com/400x225/28a745/FFFFFF?text=Championship" class="img-fluid" alt="Sports">
+                        <div class="video-duration">18:20</div>
+                        <div class="video-category">⚽ SPORTS</div>
+                    </div>
+                    <h6 class="mb-2">🏆 Championship Finals Recap</h6>
+                    <p class="text-muted small mb-2">All the highlights and key moments from an incredible championship match...</p>
+                    <div class="video-stats">
+                        <span>👁️ 3.2M views</span>
+                        <span>🕐 6 hours ago</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 video-item" data-category="business">
+                    <div class="video-thumbnail mb-3">
+                        <img src="https://via.placeholder.com/400x225/ffc107/000000?text=Market+Update" class="img-fluid" alt="Business">
+                        <div class="video-duration">14:55</div>
+                        <div class="video-category">💰 BUSINESS</div>
+                    </div>
+                    <h6 class="mb-2">📊 Weekly Market Roundup</h6>
+                    <p class="text-muted small mb-2">Expert analysis of this week's market movements and what to expect next...</p>
+                    <div class="video-stats">
+                        <span>👁️ 567K views</span>
+                        <span>🕐 1 day ago</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 video-item" data-category="health">
+                    <div class="video-thumbnail mb-3">
+                        <img src="https://via.placeholder.com/400x225/17a2b8/FFFFFF?text=Health+Report" class="img-fluid" alt="Health">
+                        <div class="video-duration">9:40</div>
+                        <div class="video-category">🏥 HEALTH</div>
+                    </div>
+                    <h6 class="mb-2">💊 Medical Breakthrough Discovery</h6>
+                    <p class="text-muted small mb-2">Scientists announce promising results in cancer treatment research...</p>
+                    <div class="video-stats">
+                        <span>👁️ 1.1M views</span>
+                        <span>🕐 8 hours ago</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <h5>DNBC</h5>
+                    <p>Daily News & Broadcasting Corporation - Your trusted source for global news and information.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50">Home</a></li>
+                        <li><a href="about.html" class="text-white-50">About Us</a></li>
+                        <li><a href="world.html" class="text-white-50">World News</a></li>
+                        <li><a href="sports.html" class="text-white-50">Sports</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h6>More Pages</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="business.html" class="text-white-50">Business</a></li>
+                        <li><a href="cities.html" class="text-white-50">Top Cities</a></li>
+                        <li><a href="live.html" class="text-white-50">Live News</a></li>
+                        <li><a href="video.html" class="text-white-50">Videos</a></li>
+                        <li><a href="contact.html" class="text-white-50">Contact</a></li>
+                        <li><a href="feedback.html" class="text-white-50">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6>Contact Information</h6>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>DNBC Headquarters, London, UK</p>
+                    <p><i class="fas fa-phone me-2"></i>+44 20 1234 5678</p>
+                    <p><i class="fas fa-envelope me-2"></i>news@dnbc.com</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2024 DNBC - Daily News & Broadcasting Corporation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="btn btn-primary back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+    
+    <script>
+        // Video player functionality
+        function playVideo(videoId) {
+            const overlay = document.querySelector(`#${videoId}-player .video-overlay`);
+            overlay.innerHTML = `
+                <div class="w-100 h-100 d-flex align-items-center justify-content-center">
+                    <div class="text-white text-center">
+                        <i class="fas fa-spinner fa-spin fa-3x mb-3"></i>
+                        <p>Loading video...</p>
+                    </div>
+                </div>
+            `;
+            
+            setTimeout(() => {
+                overlay.innerHTML = `
+                    <div class="w-100 h-100 d-flex align-items-center justify-content-center bg-dark">
+                        <div class="text-white text-center">
+                            <i class="fas fa-play-circle fa-5x mb-3"></i>
+                            <p>Video is now playing!</p>
+                            <small>In a real application, this would be a video player.</small>
+                        </div>
+                    </div>
+                `;
+            }, 2000);
+        }
+        
+        // Category filtering
+        document.querySelectorAll('.category-filter').forEach(button => {
+            button.addEventListener('click', function() {
+                // Update active button
+                document.querySelectorAll('.category-filter').forEach(btn => {
+                    btn.classList.remove('active');
+                    btn.classList.add('btn-outline-primary');
+                    btn.classList.remove('btn-primary');
+                });
+                
+                this.classList.add('active');
+                this.classList.remove('btn-outline-primary');
+                this.classList.add('btn-primary');
+                
+                // Filter videos
+                const category = this.dataset.category;
+                const videos = document.querySelectorAll('.video-item');
+                
+                videos.forEach(video => {
+                    if (category === 'all' || video.dataset.category === category) {
+                        video.style.display = 'block';
+                        video.classList.add('fade-in');
+                    } else {
+                        video.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Load video functionality
+        function loadVideo(videoId) {
+            // Simulate loading a new video
+            console.log(`Loading video: ${videoId}`);
+            // In a real application, this would update the main player
+        }
+    </script>
+</body>
+</html>

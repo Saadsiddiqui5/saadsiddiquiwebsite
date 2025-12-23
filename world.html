@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Today in World - DNBC News</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+     <div class="bg-dark text-white fixed-top">
+    <div class="container">
+        <div class="row align-items-center py-2 small">
+
+            <!-- DATE / TIME -->
+            <div class="col-12 col-md-8 text-center text-md-start mb-1 mb-md-0">
+                <span id="current-datetime"></span>
+            </div>
+
+            <!-- SOCIAL ICONS -->
+            <div class="col-12 col-md-4 text-center text-md-end">
+                <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- NAVBAR (NOW BELOW TOPBAR) -->
+<nav class="navbar navbar-expand-lg fixed-top bg-white">
+
+    <div class="container">
+        <div class="center">
+            <div class="logo">
+                <span>D</span><span>N</span><span>B</span><span>C</span>
+            </div>
+        </div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link active" href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="world.html">Today in World</a></li>
+                <li class="nav-item"><a class="nav-link" href="sports.html">Sports</a></li>
+                <li class="nav-item"><a class="nav-link" href="business.html">Business</a></li>
+                <li class="nav-item"><a class="nav-link" href="cities.html">Top Cities</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <!-- World News Hero Section -->
+    <section class="world-hero-section py-5" style="background: linear-gradient(135deg, rgba(231, 237, 255, 0), rgba(255, 255, 255, 0)), url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&h=800&q=80'); background-size: cover; background-position: center; background-attachment: fixed; position: relative; overflow: hidden;">
+        <!-- Animated Background Elements -->
+        <div class="position-absolute top-0 start-0 w-100 h-100" style="opacity: 0.1;">
+            <div class="float-animation" style="position: absolute; top: 15%; left: 8%; width: 100px; height: 100px; background: rgba(255,255,255,0.2); border-radius: 50%; animation-delay: 0s;"></div>
+            <div class="float-animation" style="position: absolute; top: 65%; right: 12%; width: 80px; height: 80px; background: rgba(255,255,255,0.15); border-radius: 50%; animation-delay: 2s;"></div>
+            <div class="float-animation" style="position: absolute; bottom: 25%; left: 18%; width: 90px; height: 90px; background: rgba(255,255,255,0.25); border-radius: 50%; animation-delay: 4s;"></div>
+        </div>
+        
+        <div class="container position-relative">
+            <div class="row align-items-center min-vh-50">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="fade-in">
+                        <div class="d-flex justify-content-center gap-3 mb-4">
+                            <span class="badge bg-danger fs-6 px-3 py-2 pulse">🔴 BREAKING</span>
+                            <span class="badge bg-warning text-dark fs-6 px-3 py-2">🌍 GLOBAL</span>
+                            <span class="badge bg-success fs-6 px-3 py-2">📡 LIVE</span>
+                        </div>
+                        <h1 class="display-2 fw-bold mb-4 text-white" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">🌍 Today in World</h1>
+                        <p class="lead mb-4 text-white fw-bold">Breaking news and comprehensive coverage from every corner of the globe</p>
+                        <div class="d-flex justify-content-center gap-4 flex-wrap">
+                            <div class="badge bg-light text-dark p-3 rounded-pill">
+                                🌎 Americas
+                            </div>
+                            <div class="badge bg-light text-dark p-3 rounded-pill">
+                            🌍 Europe
+                            </div>
+                            <div class="badge bg-light text-dark p-3 rounded-pill">
+                                🌏 Asia-Pacific
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- World News Content -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">🌍 Global News Updates</h2>
+                <p class="lead text-muted">Latest developments from around the world</p>
+            </div>
+            
+            <!-- Breaking News -->
+            <div class="world-news-card fade-in" style="animation-delay: 0.1s;">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-2 text-center">
+                        <img src="https://flagcdn.com/w80/us.png" alt="USA Flag" class="country-flag mb-2">
+                        <small class="text-muted d-block">United States</small>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <span class="badge bg-danger pulse">🔴 BREAKING</span>
+                                <small class="text-muted">2 hours ago</small>
+                            </div>
+                            <h4 class="card-title text-primary">US Senate Passes Historic Climate Legislation</h4>
+                            <p class="card-text">Landmark climate bill approved with bipartisan support, allocating $370 billion for renewable energy initiatives and carbon emission reductions over the next decade.</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm read-article-btn" data-article-id="world-1">📖 Read Full Article</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=200&q=80" alt="Climate Legislation" class="img-fluid rounded news-thumbnail">
+                    </div>
+                </div>
+            </div>
+
+            <div class="world-news-card fade-in" style="animation-delay: 0.2s;">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-2 text-center">
+                        <img src="https://flagcdn.com/w80/gb.png" alt="UK Flag" class="country-flag mb-2">
+                        <small class="text-muted d-block">United Kingdom</small>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <span class="badge bg-primary">🏛️ POLITICS</span>
+                                <small class="text-muted">4 hours ago</small>
+                            </div>
+                            <h4 class="card-title text-primary">UK Announces New Trade Partnership with Asian Nations</h4>
+                            <p class="card-text">Britain finalizes comprehensive trade agreement with 11 Asian countries, expected to boost GDP by 2.3% and create thousands of new jobs across various sectors.</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm read-article-btn" data-article-id="world-2">📖 Read Full Article</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=200&q=80" alt="Trade Partnership" class="img-fluid rounded news-thumbnail">
+                    </div>
+                </div>
+            </div>
+
+            <div class="world-news-card fade-in" style="animation-delay: 0.3s;">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-2 text-center">
+                        <img src="https://flagcdn.com/w80/de.png" alt="Germany Flag" class="country-flag mb-2">
+                        <small class="text-muted d-block">Germany</small>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <span class="badge bg-success">💻 TECHNOLOGY</span>
+                                <small class="text-muted">6 hours ago</small>
+                            </div>
+                            <h4 class="card-title text-primary">Germany Launches World's First Quantum Internet Network</h4>
+                            <p class="card-text">Berlin unveils revolutionary quantum communication system connecting major universities, promising unprecedented security for sensitive data transmission.</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm read-article-btn" data-article-id="world-3">📖 Read Full Article</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6npCuVkywkRkhwH5B5V2-SSXsxGclrYElAQ&s" alt="Quantum Technology" class="img-fluid rounded news-thumbnail">
+                    </div>
+                </div>
+            </div>
+
+            <div class="world-news-card fade-in" style="animation-delay: 0.4s;">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-2 text-center">
+                        <img src="https://flagcdn.com/w80/jp.png" alt="Japan Flag" class="country-flag mb-2">
+                        <small class="text-muted d-block">Japan</small>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <span class="badge bg-warning text-dark">💰 ECONOMY</span>
+                                <small class="text-muted">8 hours ago</small>
+                            </div>
+                            <h4 class="card-title text-primary">Japan's Economic Recovery Exceeds Expectations</h4>
+                            <p class="card-text">Tokyo reports 4.2% GDP growth in Q3, driven by strong domestic consumption and record-breaking tourism numbers following border reopening.</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm read-article-btn" data-article-id="world-4">📖 Read Full Article</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=200&q=80" alt="Japan Economy" class="img-fluid rounded news-thumbnail">
+                    </div>
+                </div>
+            </div>
+
+            <div class="world-news-card fade-in" style="animation-delay: 0.5s;">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-2 text-center">
+                        <img src="https://flagcdn.com/w80/br.png" alt="Brazil Flag" class="country-flag mb-2">
+                        <small class="text-muted d-block">Brazil</small>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <span class="badge bg-success">🌳 ENVIRONMENT</span>
+                                <small class="text-muted">10 hours ago</small>
+                            </div>
+                            <h4 class="card-title text-primary">Amazon Rainforest Shows Signs of Recovery</h4>
+                            <p class="card-text">Satellite data reveals 15% reduction in deforestation rates compared to last year, marking significant progress in conservation efforts.</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm read-article-btn" data-article-id="world-5">📖 Read Full Article</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=200&q=80" alt="Amazon Rainforest" class="img-fluid rounded news-thumbnail">
+                    </div>
+                </div>
+            </div>
+
+            <div class="world-news-card fade-in" style="animation-delay: 0.6s;">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-2 text-center">
+                        <img src="https://flagcdn.com/w80/in.png" alt="India Flag" class="country-flag mb-2">
+                        <small class="text-muted d-block">India</small>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <span class="badge bg-info">🚀 SCIENCE</span>
+                                <small class="text-muted">12 hours ago</small>
+                            </div>
+                            <h4 class="card-title text-primary">India Successfully Launches Mars Mission 2.0</h4>
+                            <p class="card-text">ISRO's advanced spacecraft begins journey to Mars, carrying cutting-edge equipment to study atmospheric conditions and search for signs of life.</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm read-article-btn" data-article-id="world-6">📖 Read Full Article</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=200&q=80" alt="Mars Mission" class="img-fluid rounded news-thumbnail">
+                    </div>
+                </div>
+            </div>
+
+            <div class="world-news-card fade-in" style="animation-delay: 0.7s;">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-2 text-center">
+                        <img src="https://flagcdn.com/w80/au.png" alt="Australia Flag" class="country-flag mb-2">
+                        <small class="text-muted d-block">Australia</small>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <span class="badge bg-warning text-dark">🌧️ WEATHER</span>
+                                <small class="text-muted">14 hours ago</small>
+                            </div>
+                            <h4 class="card-title text-primary">Australia Experiences Unprecedented Rainfall</h4>
+                            <p class="card-text">Eastern states receive record precipitation, ending three-year drought and replenishing critical water reservoirs across the continent.</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm read-article-btn" data-article-id="world-7">📖 Read Full Article</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <img src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=200&q=80" alt="Australian Weather" class="img-fluid rounded news-thumbnail">
+                    </div>
+                </div>
+            </div>
+
+            <div class="world-news-card fade-in" style="animation-delay: 0.8s;">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-2 text-center">
+                        <img src="https://flagcdn.com/w80/ca.png" alt="Canada Flag" class="country-flag mb-2">
+                        <small class="text-muted d-block">Canada</small>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <span class="badge bg-primary">🏥 HEALTH</span>
+                                <small class="text-muted">16 hours ago</small>
+                            </div>
+                            <h4 class="card-title text-primary">Canada Approves Revolutionary Cancer Treatment</h4>
+                            <p class="card-text">Health Canada clears breakthrough immunotherapy drug showing 85% success rate in clinical trials for aggressive cancers.</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm read-article-btn" data-article-id="world-8">📖 Read Full Article</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=200&q=80" alt="Medical Research" class="img-fluid rounded news-thumbnail">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Topics Section -->
+    <section class="trending-topics-section py-5" style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">🔥 Trending Worldwide</h2>
+                <p class="lead text-muted">Most discussed topics across the globe</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="trending-main-story fade-in" style="animation-delay: 0.1s;">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=400&q=80" alt="Global Summit" class="img-fluid rounded">
+                            <div class="story-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-4" style="background: linear-gradient(transparent, rgba(0,0,0,0.8)); border-radius: 0.375rem;">
+                                <span class="badge bg-danger mb-2 align-self-start pulse">🌍 GLOBAL SUMMIT</span>
+                                <h3 class="text-white">World Leaders Unite for Climate Action</h3>
+                                <p class="text-white-50">Historic agreement reached at COP29 with unprecedented commitments from 195 nations.</p>
+                                <button class="btn btn-light align-self-start">📖 Read Coverage</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="trending-sidebar">
+                        <h5 class="mb-4">📈 Trending Now</h5>
+                        <div class="trending-item fade-in" style="animation-delay: 0.2s;">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="trending-rank bg-danger text-white">1</div>
+                                <div class="ms-3">
+                                    <h6 class="mb-1">Climate Summit Agreement</h6>
+                                    <small class="text-muted">🔥 2.8M discussions</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trending-item fade-in" style="animation-delay: 0.3s;">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="trending-rank bg-primary text-white">2</div>
+                                <div class="ms-3">
+                                    <h6 class="mb-1">Quantum Internet Launch</h6>
+                                    <small class="text-muted">💻 1.9M discussions</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trending-item fade-in" style="animation-delay: 0.4s;">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="trending-rank bg-success text-white">3</div>
+                                <div class="ms-3">
+                                    <h6 class="mb-1">Mars Mission Success</h6>
+                                    <small class="text-muted">🚀 1.5M discussions</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trending-item fade-in" style="animation-delay: 0.5s;">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="trending-rank bg-success text-white">4</div>
+                                <div class="ms-3">
+                                    <h6 class="mb-1">Economic Recovery</h6>
+                                    <small class="text-muted">💰 1.2M discussions</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trending-item fade-in" style="animation-delay: 0.6s;">
+                            <div class="d-flex align-items-center">
+                                <div class="trending-rank bg-info text-white">5</div>
+                                <div class="ms-3">
+                                    <h6 class="mb-1">Cancer Breakthrough</h6>
+                                    <small class="text-muted">🏥 980K discussions</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Statistics Section -->
+    <section class="global-stats-section py-5" style="background: linear-gradient(135deg, #000000 0%, #000000 100%);">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title text-white">📊 Global Impact Today</h2>
+                <p class="lead text-white-50">Real-time statistics from around the world</p>
+            </div>
+            <div class="row text-center">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stat-card fade-in" style="animation-delay: 0.1s;">
+                        <div class="stat-icon mb-3">
+                            <i class="fas fa-globe fa-3x text-primary"></i>
+                        </div>
+                        <h3 class="text-white counter" data-target="195">0</h3>
+                        <p class="text-white-50">Countries Covered</p>
+                        <small class="text-primary">📰 Live Updates</small>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stat-card fade-in" style="animation-delay: 0.2s;">
+                        <div class="stat-icon mb-3">
+                            <i class="fas fa-users fa-3x text-success"></i>
+                        </div>
+                        <h3 class="text-white counter" data-target="7.8">0</h3>
+                        <p class="text-white-50">Billion People Informed</p>
+                        <small class="text-success">🌍 Global Reach</small>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stat-card fade-in" style="animation-delay: 0.3s;">
+                        <div class="stat-icon mb-3">
+                            <i class="fas fa-newspaper fa-3x text-warning"></i>
+                        </div>
+                        <h3 class="text-white counter" data-target="24">0</h3>
+                        <p class="text-white-50">Hours Daily Coverage</p>
+                        <small class="text-warning">⏰ Non-Stop News</small>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stat-card fade-in" style="animation-delay: 0.4s;">
+                        <div class="stat-icon mb-3">
+                            <i class="fas fa-language fa-3x text-info"></i>
+                        </div>
+                        <h3 class="text-white counter" data-target="50">0</h3>
+                        <p class="text-white-50">Languages Supported</p>
+                        <small class="text-info">🗣️ Multilingual</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- World Map Section -->
+    <section class="world-map-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">🗺️ News Around the World</h2>
+                <p class="lead text-muted">Interactive coverage from every continent</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mb-4">
+                    <div class="map-container fade-in" style="animation-delay: 0.1s;">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=500&q=80" alt="World Map" class="img-fluid rounded">
+                            <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(26, 42, 91, 0.8); border-radius: 0.375rem;">
+                                <div class="text-center text-white">
+                                    <i class="fas fa-map-marked-alt fa-4x mb-3"></i>
+                                    <h4>Interactive World Map</h4>
+                                    <p class="mb-3">Click regions to explore news coverage</p>
+                                    <button class="btn btn-light">🌍 Explore Map</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="regional-news">
+                        <h5 class="mb-4">🌎 Regional Highlights</h5>
+                        <div class="region-item fade-in" style="animation-delay: 0.2s;">
+                            <div class="d-flex align-items-center mb-3 p-3 rounded" style="background: rgba(40, 167, 69, 0.1);">
+                                <div class="region-icon me-3">
+                                    <i class="fas fa-globe-americas fa-2x text-success"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Americas</h6>
+                                    <small class="text-muted">12 active stories</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="region-item fade-in" style="animation-delay: 0.3s;">
+                            <div class="d-flex align-items-center mb-3 p-3 rounded" style="background: rgba(13, 202, 240, 0.1);">
+                                <div class="region-icon me-3">
+                                    <i class="fas fa-globe-europe fa-2x text-info"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Europe</h6>
+                                    <small class="text-muted">8 active stories</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="region-item fade-in" style="animation-delay: 0.4s;">
+                            <div class="d-flex align-items-center mb-3 p-3 rounded" style="background: rgba(255, 193, 7, 0.1);">
+                                <div class="region-icon me-3">
+                                    <i class="fas fa-globe-asia fa-2x text-warning"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Asia-Pacific</h6>
+                                    <small class="text-muted">15 active stories</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="region-item fade-in" style="animation-delay: 0.5s;">
+                            <div class="d-flex align-items-center p-3 rounded" style="background: rgba(220, 53, 69, 0.1);">
+                                <div class="region-icon me-3">
+                                    <i class="fas fa-globe-africa fa-2x text-danger"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Africa & Middle East</h6>
+                                    <small class="text-muted">6 active stories</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Footer -->
+<footer class="footer-section py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4">
+                <h5 class="footer-title">DNBC</h5>
+                <p>Daily News & Broadcasting Corporation – Your trusted source for global news and information.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook fa-lg"></i></a>
+                    <a href="#"><i class="fab fa-twitter fa-lg"></i></a>
+                    <a href="#"><i class="fab fa-instagram fa-lg"></i></a>
+                    <a href="#"><i class="fab fa-youtube fa-lg"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-2">
+                <h6 class="footer-heading">Quick Links</h6>
+                <ul class="list-unstyled">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="world.html">World News</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-2">
+                <h6 class="footer-heading">More Pages</h6>
+                <ul class="list-unstyled">
+                    <li><a href="business.html">Business</a></li>
+                    <li><a href="cities.html">Top Cities</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4">
+                <h6 class="footer-heading">Contact Information</h6>
+                <p><i class="fas fa-map-marker-alt me-2"></i>DNBC Headquarters, London, UK</p>
+                <p><i class="fas fa-phone me-2"></i>+44 20 1234 5678</p>
+                <p><i class="fas fa-envelope me-2"></i>news@dnbc.com</p>
+            </div>
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="text-center">
+            <p class="footer-bottom">
+                © 2024 DNBC – Daily News & Broadcasting Corporation. All rights reserved.
+            </p>
+        </div>
+    </div>
+</footer>
+
+
+    <button id="back-to-top" class="btn btn-primary back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Article Modal -->
+    <div class="modal fade" id="articleModal" tabindex="-1" aria-labelledby="articleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div class="d-flex align-items-center">
+                        <span id="articleCategory" class="badge bg-primary me-3">Category</span>
+                        <h5 class="modal-title" id="articleModalLabel">Article Title</h5>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="article-meta mb-4">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-calendar-alt me-2 text-muted"></i>
+                                <span id="articleDate" class="text-muted">Date</span>
+                            </div>
+                            <div class="d-flex align-items-center gap-3">
+                                <span class="text-muted"><i class="fas fa-eye me-1"></i><span id="articleViews">0</span> views</span>
+                                <span class="text-muted"><i class="fas fa-comments me-1"></i><span id="articleComments">0</span> comments</span>
+                            </div>
+                        </div>
+                    </div>
+                    <img id="articleImage" src="" alt="Article Image" class="img-fluid rounded mb-4" style="width: 100%; height: 300px; object-fit: cover;">
+                    <div id="articleContent" class="article-content">
+                        <!-- Article content will be loaded here -->
+                    </div>
+                    <div class="article-tags mt-4">
+                        <h6>Tags:</h6>
+                        <div id="articleTags" class="d-flex flex-wrap gap-2">
+                            <!-- Tags will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <div class="d-flex justify-content-between w-100">
+                        <div class="social-share">
+                            <button class="btn btn-outline-primary btn-sm me-2" onclick="shareArticle('facebook')">
+                                <i class="fab fa-facebook-f me-1"></i>Share
+                            </button>
+                            <button class="btn btn-outline-info btn-sm me-2" onclick="shareArticle('twitter')">
+                                <i class="fab fa-twitter me-1"></i>Tweet
+                            </button>
+                            <button class="btn btn-outline-success btn-sm" onclick="shareArticle('whatsapp')">
+                                <i class="fab fa-whatsapp me-1"></i>WhatsApp
+                            </button>
+                        </div>
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>

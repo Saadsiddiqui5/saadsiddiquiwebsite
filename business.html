@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business - DNBC News</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+     <div class="bg-dark text-white fixed-top">
+    <div class="container">
+        <div class="row align-items-center py-2 small">
+
+            <!-- DATE / TIME -->
+            <div class="col-12 col-md-8 text-center text-md-start mb-1 mb-md-0">
+                <span id="current-datetime"></span>
+            </div>
+
+            <!-- SOCIAL ICONS -->
+            <div class="col-12 col-md-4 text-center text-md-end">
+                <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- NAVBAR (NOW BELOW TOPBAR) -->
+<nav class="navbar navbar-expand-lg fixed-top bg-white">
+
+    <div class="container">
+        <div class="center">
+            <div class="logo">
+                <span>D</span><span>N</span><span>B</span><span>C</span>
+            </div>
+        </div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link active" href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="world.html">Today in World</a></li>
+                <li class="nav-item"><a class="nav-link" href="sports.html">Sports</a></li>
+                <li class="nav-item"><a class="nav-link" href="business.html">Business</a></li>
+                <li class="nav-item"><a class="nav-link" href="cities.html">Top Cities</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+    <!-- Business Hero Section -->
+    <section class="business-hero-section py-5" style="background: linear-gradient(135deg, rgba(26, 42, 91, 0), rgba(230, 57, 71, 0)), url('https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&h=800&q=80'); background-size: cover; background-position: center; background-attachment: fixed; position: relative; overflow: hidden;">
+        <!-- Animated Background Elements -->
+        <div class="position-absolute top-0 start-0 w-100 h-100" style="opacity: 0.1;">
+            <div class="float-animation" style="position: absolute; top: 20%; left: 10%; width: 80px; height: 80px; background: rgba(255,255,255,0.2); border-radius: 50%; animation-delay: 0s;"></div>
+            <div class="float-animation" style="position: absolute; top: 60%; right: 15%; width: 60px; height: 60px; background: rgba(255,255,255,0.15); border-radius: 50%; animation-delay: 2s;"></div>
+            <div class="float-animation" style="position: absolute; bottom: 30%; left: 20%; width: 70px; height: 70px; background: rgba(255,255,255,0.25); border-radius: 50%; animation-delay: 4s;"></div>
+        </div>
+        
+        <div class="container position-relative">
+            <div class="row align-items-center min-vh-50">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="fade-in">
+                        <div class="d-flex justify-content-center gap-3 mb-4">
+                            <span class="badge bg-success fs-6 px-3 py-2">📈 MARKETS LIVE</span>
+                            <span class="badge bg-warning text-dark fs-6 px-3 py-2">💰 BREAKING</span>
+                        </div>
+                        <h1 class="display-2 fw-bold mb-4 text-white" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">💼 Business & Finance</h1>
+                        <p class="lead mb-4 fw-bold text-white">Real-time market insights, economic analysis, and global financial news</p>
+                        <div class="d-flex justify-content-center gap-4 flex-wrap">
+                            <div class="badge bg-light text-dark p-3 rounded-pill">
+                                📊 Live Markets
+                            </div>
+                            <div class="badge bg-light text-dark p-3 rounded-pill">
+                             🌍 Global Economy
+                            </div>
+                            <div class="badge bg-light text-dark p-3 rounded-pill">
+                              💎 Crypto Updates
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h2 class="section-title mb-4">Latest Business News</h2>
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="business-news-card h-100 fade-in" style="animation-delay: 0.1s;">
+                                <div class="position-relative">
+                                    <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=200&q=80" alt="Tech Stocks Trading" class="card-img-top">
+                                    <div class="position-absolute top-0 start-0 m-3">
+                                        <span class="badge bg-success">MARKETS</span>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Tech Giants Rally Despite Market Volatility</h5>
+                                    <p class="card-text">Apple, Microsoft, and Google shares surge 5% as quarterly earnings exceed analyst expectations.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <small class="text-muted"><i class="far fa-clock me-1"></i>1 hour ago</small>
+                                        <small class="text-success">📈 +5.2%</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="business-news-card h-100 fade-in" style="animation-delay: 0.2s;">
+                                <div class="position-relative">
+                                    <img src="https://images.unsplash.com/photo-1621761191319-c6fb62004040?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=200&q=80" alt="Bitcoin Cryptocurrency" class="card-img-top">
+                                    <div class="position-absolute top-0 start-0 m-3">
+                                        <span class="badge bg-success text-white">CRYPTO</span>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Bitcoin Reaches New All-Time High</h5>
+                                    <p class="card-text">Digital currency breaks $75,000 barrier amid institutional investment surge and regulatory clarity.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <small class="text-muted"><i class="far fa-clock me-1"></i>3 hours ago</small>
+                                        <small class="text-dark">₿ $75,234</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="business-news-card h-100 fade-in" style="animation-delay: 0.3s;">
+                                <div class="position-relative">
+                                    <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=200&q=80" alt="Renewable Energy Wind Turbines" class="card-img-top">
+                                    <div class="position-absolute top-0 start-0 m-3">
+                                        <span class="badge bg-primary">ENERGY</span>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Renewable Energy Investment Doubles</h5>
+                                    <p class="card-text">Global funding for clean energy projects reaches $500 billion, signaling major shift toward sustainability.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <small class="text-muted"><i class="far fa-clock me-1"></i>5 hours ago</small>
+                                        <small class="text-dark">🌱 $500B</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="business-news-card h-100 fade-in" style="animation-delay: 0.3s;">
+                                <div class="position-relative">
+                                    <img src="https://www.reuters.com/resizer/v2/52A5N66ATFLHDDNOYIIZEVFZTI.jpg?auth=67330e66fc3726d3567689c78ea043b058dfd483177104efc374d2e181b71887&width=1080&quality=80" alt="Renewable Energy Wind Turbines" class="card-img-top">
+                                    <div class="position-absolute top-0 start-0 m-3">
+                                        <span class="badge bg-primary">ENERGY</span>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">New York City commercial real estate industry seeks to work with Mamdani as rent freezes threaten </h5>
+                                    <p class="card-text">Democratic candidate for New York City mayor Zohran Mamdani waves on stage after winning the 2025 New York City Mayoral race, at an election night rally in the Brooklyn borough of New York City, New York.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <small class="text-muted"><i class="far fa-clock me-1"></i>5 hours ago</small>
+                                        <small class="text-dark">🌱 $500B</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="business-news-card h-100 fade-in" style="animation-delay: 0.3s;">
+                                <div class="position-relative">
+                                    <img src="https://www.reuters.com/resizer/v2/2RYQOGTDZBPC7DWHZIGRMRAJ3M.jpg?auth=3857cde12362794bd056b396991eac36fb3fc9678b838ce6b776150e4ac9ad2f&width=960&quality=80" alt="Renewable Energy Wind Turbines" class="card-img-top">
+                                    <div class="position-absolute top-0 start-0 m-3">
+                                        <span class="badge bg-primary">ENERGY</span>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">KKR, TPG and Warburg Pincus to bid for Hong Kong-based Acclime in over $900mln deal, sources say</h5>
+                                    <p class="card-text">HONG KONG, Nov 10 (Reuters) - Acclime, a Hong Kong-based advisory and corporate services firm, has selected a handful of bidders to submit binding offers for the company, in a deal that coul</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <small class="text-muted"><i class="far fa-clock me-1"></i>5 hours ago</small>
+                                        <small class="text-dark">🌱 $500B</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="business-news-card h-100 fade-in" style="animation-delay: 0.4s;">
+                                <div class="position-relative">
+                                    <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=200&q=80" alt="Federal Reserve Banking" class="card-img-top">
+                                    <div class="position-absolute top-0 start-0 m-3">
+                                        <span class="badge bg-success text-white">BANKING</span>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Federal Reserve Holds Interest Rates Steady</h5>
+                                    <p class="card-text">Central bank maintains current rates at 5.25% citing controlled inflation and stable employment.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <small class="text-muted"><i class="far fa-clock me-1"></i>8 hours ago</small>
+                                        <small class="text-dark">🏦 5.25%</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <!-- Live Market Summary -->
+                    <div class="market-summary-card mb-4 fade-in" style="animation-delay: 0.5s;">
+                        <div class="card-header bg-gradient-primary text-white d-flex align-items-center justify-content-between">
+                            <h5 class="mb-0">📊 Live Markets</h5>
+                            <span class="badge bg-success pulse">🔴 LIVE</span>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table table-hover mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Index</th>
+                                        <th>Price</th>
+                                        <th>Change</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="market-row">
+                                        <td><strong>S&P 500</strong></td>
+                                        <td>4,567.32</td>
+                                        <td class="stock-up">📈 +1.2%</td>
+                                    </tr>
+                                    <tr class="market-row">
+                                        <td><strong>Dow Jones</strong></td>
+                                        <td>34,289.74</td>
+                                        <td class="stock-up">📈 +0.8%</td>
+                                    </tr>
+                                    <tr class="market-row">
+                                        <td><strong>NASDAQ</strong></td>
+                                        <td>14,456.89</td>
+                                        <td class="stock-up">📈 +1.5%</td>
+                                    </tr>
+                                    <tr class="market-row">
+                                        <td><strong>FTSE 100</strong></td>
+                                        <td>7,234.56</td>
+                                        <td class="stock-down">📉 -0.3%</td>
+                                    </tr>
+                                    <tr class="market-row">
+                                        <td><strong>Nikkei 225</strong></td>
+                                        <td>28,987.45</td>
+                                        <td class="stock-up">📈 +0.9%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Economic Indicators -->
+                    <div class="economic-indicators-card mb-4 fade-in" style="animation-delay: 0.6s;">
+                        <div class="card bg-light border-0 shadow-sm">
+                            <div class="card-header bg-white border-0">
+                                <h5 class="text-primary mb-0">📈 Economic Indicators</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="indicator-item d-flex justify-content-between align-items-center mb-3 p-2 rounded" style="background: rgba(40, 167, 69, 0.1);">
+                                    <div>
+                                        <span class="fw-bold">Unemployment Rate</span>
+                                        <br><small class="text-muted">Monthly Change</small>
+                                    </div>
+                                    <div class="text-end">
+                                        <span class="fw-bold text-success">3.7%</span>
+                                        <br><small class="text-success">-0.1%</small>
+                                    </div>
+                                </div>
+                                <div class="indicator-item d-flex justify-content-between align-items-center mb-3 p-2 rounded" style="background: rgba(255, 193, 7, 0.1);">
+                                    <div>
+                                        <span class="fw-bold">Inflation Rate</span>
+                                        <br><small class="text-muted">Annual Rate</small>
+                                    </div>
+                                    <div class="text-end">
+                                        <span class="fw-bold text-warning">2.4%</span>
+                                        <br><small class="text-warning">+0.2%</small>
+                                    </div>
+                                </div>
+                                <div class="indicator-item d-flex justify-content-between align-items-center mb-3 p-2 rounded" style="background: rgba(13, 202, 240, 0.1);">
+                                    <div>
+                                        <span class="fw-bold">GDP Growth</span>
+                                        <br><small class="text-muted">Quarterly</small>
+                                    </div>
+                                    <div class="text-end">
+                                        <span class="fw-bold text-info">2.1%</span>
+                                        <br><small class="text-info">+0.3%</small>
+                                    </div>
+                                </div>
+                                <div class="indicator-item d-flex justify-content-between align-items-center p-2 rounded" style="background: rgba(220, 53, 69, 0.1);">
+                                    <div>
+                                        <span class="fw-bold">Oil Price (WTI)</span>
+                                        <br><small class="text-muted">Per Barrel</small>
+                                    </div>
+                                    <div class="text-end">
+                                        <span class="fw-bold text-danger">$78.45</span>
+                                        <br><small class="text-danger">-$2.15</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Trending Stocks -->
+                    <div class="trending-stocks-card fade-in" style="animation-delay: 0.7s;">
+                        <div class="card border-0 shadow-sm">
+                            <div class="card-header bg-gradient-secondary text-white">
+                                <h5 class="mb-0">🔥 Trending Stocks</h5>
+                            </div>
+                            <div class="card-body p-0">
+                                <div class="trending-stock-item p-3 border-bottom">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <strong>AAPL</strong>
+                                            <br><small class="text-muted">Apple Inc.</small>
+                                        </div>
+                                        <div class="text-end">
+                                            <span class="fw-bold">$175.43</span>
+                                            <br><small class="text-success">+2.8%</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="trending-stock-item p-3 border-bottom">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <strong>TSLA</strong>
+                                            <br><small class="text-muted">Tesla Inc.</small>
+                                        </div>
+                                        <div class="text-end">
+                                            <span class="fw-bold">$248.92</span>
+                                            <br><small class="text-success">+4.1%</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="trending-stock-item p-3">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <strong>NVDA</strong>
+                                            <br><small class="text-muted">NVIDIA Corp.</small>
+                                        </div>
+                                        <div class="text-end">
+                                            <span class="fw-bold">$421.67</span>
+                                            <br><small class="text-success">+6.2%</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Market Analysis Section -->
+    <section class="market-analysis-section py-5" style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">📊 Market Analysis & Insights</h2>
+                <p class="lead text-muted">Expert analysis and market predictions</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="analysis-card fade-in" style="animation-delay: 0.1s;">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="position-relative">
+                                <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=300&q=80" alt="Market Analysis Charts" class="card-img-top">
+                                <div class="position-absolute top-0 start-0 m-3">
+                                    <span class="badge bg-primary">ANALYSIS</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Q4 Market Outlook: Bullish Momentum Expected</h5>
+                                <p class="card-text">Technical analysis suggests continued upward trend in major indices, with technology and healthcare sectors leading the charge.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <small class="text-muted">By Sarah Chen, Market Analyst</small>
+                                    <button class="btn btn-outline-primary btn-sm">Read Full Analysis</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="analysis-card fade-in" style="animation-delay: 0.2s;">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="position-relative">
+                                <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=300&q=80" alt="Global Economy" class="card-img-top">
+                                <div class="position-absolute top-0 start-0 m-3">
+                                    <span class="badge bg-warning text-dark">GLOBAL</span>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Global Economic Recovery Gains Momentum</h5>
+                                <p class="card-text">Emerging markets show strong resilience as inflation concerns ease and central banks signal policy stability.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <small class="text-muted">By Michael Rodriguez, Economist</small>
+                                    <button class="btn btn-outline-warning btn-sm">Read Full Analysis</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cryptocurrency Section -->
+    <section class="crypto-section py-5" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title text-white">₿ Cryptocurrency Market</h2>
+                <p class="lead text-white-50">Digital assets and blockchain technology updates</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="crypto-card fade-in" style="animation-delay: 0.1s;">
+                        <div class="card bg-dark text-white border-0 shadow">
+                            <div class="card-body text-center">
+                                <div class="crypto-icon mb-3">
+                                    <i class="fab fa-bitcoin fa-3x text-warning"></i>
+                                </div>
+                                <h5 class="card-title">Bitcoin</h5>
+                                <h3 class="text-warning">$75,234</h3>
+                                <p class="text-success mb-0">+8.5% (24h)</p>
+                                <small class="text-muted">Market Cap: $1.47T</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="crypto-card fade-in" style="animation-delay: 0.2s;">
+                        <div class="card bg-dark text-white border-0 shadow">
+                            <div class="card-body text-center">
+                                <div class="crypto-icon mb-3">
+                                    <i class="fab fa-ethereum fa-3x text-info"></i>
+                                </div>
+                                <h5 class="card-title">Ethereum</h5>
+                                <h3 class="text-info">$3,892</h3>
+                                <p class="text-success mb-0">+6.2% (24h)</p>
+                                <small class="text-muted">Market Cap: $468B</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="crypto-card fade-in" style="animation-delay: 0.3s;">
+                        <div class="card bg-dark text-white border-0 shadow">
+                            <div class="card-body text-center">
+                                <div class="crypto-icon mb-3">
+                                    <i class="fas fa-coins fa-3x text-primary"></i>
+                                </div>
+                                <h5 class="card-title">Cardano</h5>
+                                <h3 class="text-primary">$0.67</h3>
+                                <p class="text-danger mb-0">-2.1% (24h)</p>
+                                <small class="text-muted">Market Cap: $23.4B</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="crypto-card fade-in" style="animation-delay: 0.4s;">
+                        <div class="card bg-dark text-white border-0 shadow">
+                            <div class="card-body text-center">
+                                <div class="crypto-icon mb-3">
+                                    <i class="fas fa-gem fa-3x text-success"></i>
+                                </div>
+                                <h5 class="card-title">Solana</h5>
+                                <h3 class="text-success">$156.78</h3>
+                                <p class="text-success mb-0">+12.3% (24h)</p>
+                                <small class="text-muted">Market Cap: $71.2B</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Leaders Section -->
+    <section class="business-leaders-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">👔 Business Leaders Spotlight</h2>
+                <p class="lead text-muted">Insights from industry executives and thought leaders</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="leader-card fade-in" style="animation-delay: 0.1s;">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body text-center">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&h=150&q=80" alt="CEO Portrait" class="rounded-circle mb-3" style="width: 100px; height: 100px; object-fit: cover;">
+                                <h5 class="card-title">James Mitchell</h5>
+                                <p class="text-muted">CEO, TechCorp Industries</p>
+                                <blockquote class="blockquote-footer mb-3">
+                                    <small>"Innovation drives sustainable growth in today's digital economy."</small>
+                                </blockquote>
+                                <span class="badge bg-primary">💼 Technology</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="leader-card fade-in" style="animation-delay: 0.2s;">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body text-center">
+                                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&h=150&q=80" alt="CFO Portrait" class="rounded-circle mb-3" style="width: 100px; height: 100px; object-fit: cover;">
+                                <h5 class="card-title">Dr. Sarah Kim</h5>
+                                <p class="text-muted">CFO, Global Finance Group</p>
+                                <blockquote class="blockquote-footer mb-3">
+                                    <small>"ESG investing is reshaping capital allocation strategies worldwide."</small>
+                                </blockquote>
+                                <span class="badge bg-success">💰 Finance</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="leader-card fade-in" style="animation-delay: 0.3s;">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body text-center">
+                                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&h=150&q=80" alt="Entrepreneur Portrait" class="rounded-circle mb-3" style="width: 100px; height: 100px; object-fit: cover;">
+                                <h5 class="card-title">Robert Chen</h5>
+                                <p class="text-muted">Founder, GreenTech Solutions</p>
+                                <blockquote class="blockquote-footer mb-3">
+                                    <small>"Renewable energy is not just the future—it's the present opportunity."</small>
+                                </blockquote>
+                                <span class="badge bg-success text-white">🌱 Energy</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Footer -->
+<footer class="footer-section py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4">
+                <h5 class="footer-title">DNBC</h5>
+                <p>Daily News & Broadcasting Corporation – Your trusted source for global news and information.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook fa-lg"></i></a>
+                    <a href="#"><i class="fab fa-twitter fa-lg"></i></a>
+                    <a href="#"><i class="fab fa-instagram fa-lg"></i></a>
+                    <a href="#"><i class="fab fa-youtube fa-lg"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-2">
+                <h6 class="footer-heading">Quick Links</h6>
+                <ul class="list-unstyled">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="world.html">World News</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-2">
+                <h6 class="footer-heading">More Pages</h6>
+                <ul class="list-unstyled">
+                    <li><a href="business.html">Business</a></li>
+                    <li><a href="cities.html">Top Cities</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4">
+                <h6 class="footer-heading">Contact Information</h6>
+                <p><i class="fas fa-map-marker-alt me-2"></i>DNBC Headquarters, London, UK</p>
+                <p><i class="fas fa-phone me-2"></i>+44 20 1234 5678</p>
+                <p><i class="fas fa-envelope me-2"></i>news@dnbc.com</p>
+            </div>
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="text-center">
+            <p class="footer-bottom">
+                © 2024 DNBC – Daily News & Broadcasting Corporation. All rights reserved.
+            </p>
+        </div>
+    </div>
+</footer>
+
+
+    <button id="back-to-top" class="btn btn-primary back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports - DNBC News</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+<div class="bg-dark text-white fixed-top">
+    <div class="container">
+        <div class="row align-items-center py-2 small">
+
+            <!-- DATE / TIME -->
+            <div class="col-12 col-md-8 text-center text-md-start mb-1 mb-md-0">
+                <span id="current-datetime"></span>
+            </div>
+
+            <!-- SOCIAL ICONS -->
+            <div class="col-12 col-md-4 text-center text-md-end">
+                <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- NAVBAR (NOW BELOW TOPBAR) -->
+<nav class="navbar navbar-expand-lg fixed-top bg-white">
+
+    <div class="container">
+        <div class="center">
+            <div class="logo">
+                <span>D</span><span>N</span><span>B</span><span>C</span>
+            </div>
+        </div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link active" href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="world.html">Today in World</a></li>
+                <li class="nav-item"><a class="nav-link" href="sports.html">Sports</a></li>
+                <li class="nav-item"><a class="nav-link" href="business.html">Business</a></li>
+                <li class="nav-item"><a class="nav-link" href="cities.html">Top Cities</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+    <!-- Hero Section with Sports Highlights -->
+    <section class="sports-hero-section" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&h=1080&q=80'); background-size: cover; background-position: center; background-attachment: fixed;">
+        <div class="sports-hero-overlay"></div>
+        <div class="container position-relative">
+            <div class="row align-items-center min-vh-75">
+                <div class="col-lg-8">
+                    <div class="hero-content text-white slide-left">
+                        <div class="d-flex align-items-center mb-3">
+                            <span class="badge bg-danger me-3 pulse">🔴 LIVE</span>
+                            <span class="badge bg-warning text-dark">⚡ BREAKING</span>
+                        </div>
+                        <h1 class="display-3 fw-bold mb-4">🏆 Champions League Final Tonight!</h1>
+                        <p class="lead mb-4">Manchester City vs Inter Milan clash in the most anticipated match of the season. Don't miss the action starting at 8:00 PM GMT.</p>
+                        <div class="d-flex gap-3 mb-4">
+                            <button class="btn btn-danger btn-lg">📺 Watch Live</button>
+                            <button class="btn btn-outline-light btn-lg">📊 Live Stats</button>
+                        </div>
+                        <div class="hero-stats d-flex gap-4">
+                            <div class="stat-item">
+                                <h3 class="mb-0">2.5M</h3>
+                                <small>Viewers</small>
+                            </div>
+                            <div class="stat-item">
+                                <h3 class="mb-0">15'</h3>
+                                <small>Match Time</small>
+                            </div>
+                            <div class="stat-item">
+                                <h3 class="mb-0">1-0</h3>
+                                <small>Score</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="live-match-card slide-right">
+                        <div class="match-header">
+                            <span class="badge bg-danger mb-2">🔴 LIVE</span>
+                            <h5>Champions League Final</h5>
+                        </div>
+                        <div class="match-teams">
+                            <div class="team">
+                                <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=60&h=60&q=80" alt="Man City" class="team-logo rounded-circle">
+                                <span>Man City</span>
+                            </div>
+                            <div class="match-score">
+                                <span class="score">1 - 0</span>
+                                <small>15'</small>
+                            </div>
+                            <div class="team">
+                                <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=60&h=60&q=80" alt="Inter Milan" class="team-logo rounded-circle">
+                                <span>Inter Milan</span>
+                            </div>
+                        </div>
+                        <div class="match-events">
+                            <div class="event">
+                                <span class="time">12'</span>
+                                <span class="event-text">⚽ Goal - Haaland</span>
+                            </div>
+                            <div class="event">
+                                <span class="time">8'</span>
+                                <span class="event-text">🟨 Yellow Card - Barella</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Scores Section -->
+    <section class="live-scores-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">📊 Live Scores & Results</h2>
+                <p class="lead text-muted">Real-time updates from around the sports world</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="score-card fade-in" style="animation-delay: 0.1s;">
+                        <div class="score-header">
+                            <span class="league">Premier League</span>
+                            <span class="status live">LIVE</span>
+                        </div>
+                        <div class="score-match">
+                            <div class="team-score">
+                                <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=40&h=40&q=80" alt="Man Utd" class="rounded-circle">
+                                <span>Manchester United</span>
+                                <strong>2</strong>
+                            </div>
+                            <div class="team-score">
+                                <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=40&h=40&q=80" alt="Chelsea" class="rounded-circle">
+                                <span>Chelsea</span>
+                                <strong>1</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="score-card fade-in" style="animation-delay: 0.2s;">
+                        <div class="score-header">
+                            <span class="league">NBA</span>
+                            <span class="status live">LIVE</span>
+                        </div>
+                        <div class="score-match">
+                            <div class="team-score">
+                                <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=40&h=40&q=80" alt="Lakers" class="rounded-circle">
+                                <span>LA Lakers</span>
+                                <strong>98</strong>
+                            </div>
+                            <div class="team-score">
+                                <img src="https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=40&h=40&q=80" alt="Celtics" class="rounded-circle">
+                                <span>Boston Celtics</span>
+                                <strong>102</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="score-card fade-in" style="animation-delay: 0.3s;">
+                        <div class="score-header">
+                            <span class="league">Wimbledon</span>
+                            <span class="status live">LIVE</span>
+                        </div>
+                        <div class="score-match">
+                            <div class="team-score">
+                                <img src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=40&h=40&q=80" alt="Djokovic" class="rounded-circle">
+                                <span>N. Djokovic</span>
+                                <strong>6-4, 3-2</strong>
+                            </div>
+                            <div class="team-score">
+                                <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=40&h=40&q=80" alt="Nadal" class="rounded-circle">
+                                <span>R. Nadal</span>
+                                <strong>4-6, 2-3</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports Categories Section -->
+    <section class="sports-categories py-5" style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">🏅 Sports Categories</h2>
+                <p class="lead text-muted">Explore news from your favorite sports</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 col-md-6 mb-4">
+                    <div class="enhanced-sports-card fade-in" data-sport="football" style="animation-delay: 0.1s; background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=400&q=80'); background-size: cover; background-position: center;">
+                        <div class="sport-card-header">
+                            <div class="sport-icon">
+                                <i class="fas fa-futbol"></i>
+                            </div>
+                            <div class="sport-info">
+                                <h4 class="text-white">⚽ Football</h4>
+                                <span class="sport-subtitle text-white-50">Premier League • Champions League</span>
+                            </div>
+                            <div class="sport-stats">
+                                <span class="live-indicator">🔴 3 Live</span>
+                            </div>
+                        </div>
+                        <div class="sport-card-content">
+                            <div class="news-item">
+                                <div class="news-meta">
+                                    <span class="badge bg-danger">BREAKING</span>
+                                    <small class="text-muted">2 hours ago</small>
+                                </div>
+                                <h6>Haaland Breaks Premier League Scoring Record</h6>
+                                <p>Manchester City striker becomes youngest player to reach 30 goals in a single Premier League season.</p>
+                            </div>
+                            <div class="news-item">
+                                <div class="news-meta">
+                                    <span class="badge bg-primary">TRANSFER</span>
+                                    <small class="text-muted">4 hours ago</small>
+                                </div>
+                                <h6>Mbappé Confirms Real Madrid Move</h6>
+                                <p>PSG superstar officially announces his transfer to Los Blancos in a record-breaking deal.</p>
+                            </div>
+                        </div>
+                        <div class="sport-card-footer">
+                            <button class="btn btn-primary btn-sm">View All Football News</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 mb-4">
+                    <div class="enhanced-sports-card fade-in" data-sport="basketball" style="animation-delay: 0.2s; background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1546519638-68e109498ffc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=400&q=80'); background-size: cover; background-position: center;">
+                        <div class="sport-card-header">
+                            <div class="sport-icon">
+                                <i class="fas fa-basketball-ball"></i>
+                            </div>
+                            <div class="sport-info">
+                                <h4 class="text-white">🏀 Basketball</h4>
+                                <span class="sport-subtitle text-white-50">NBA • EuroLeague</span>
+                            </div>
+                            <div class="sport-stats">
+                                <span class="live-indicator">🔴 2 Live</span>
+                            </div>
+                        </div>
+                        <div class="sport-card-content">
+                            <div class="news-item">
+                                <div class="news-meta">
+                                    <span class="badge bg-success text-white">PLAYOFFS</span>
+                                    <small class="text-muted">1 hour ago</small>
+                                </div>
+                                <h6>Lakers Advance to NBA Finals</h6>
+                                <p>LeBron James leads Lakers to victory over Nuggets in Game 7 thriller at Crypto.com Arena.</p>
+                            </div>
+                            <div class="news-item">
+                                <div class="news-meta">
+                                    <span class="badge bg-success ">MVP</span>
+                                    <small class="text-muted">3 hours ago</small>
+                                </div>
+                                <h6>Giannis Named MVP Finalist</h6>
+                                <p>Milwaukee Bucks superstar among top three candidates for Most Valuable Player award.</p>
+                            </div>
+                        </div>
+                        <div class="sport-card-footer">
+                            <button class="btn btn-primary btn-sm">View All Basketball News</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 mb-4">
+                    <div class="enhanced-sports-card fade-in" data-sport="tennis" style="animation-delay: 0.3s; background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=400&q=80'); background-size: cover; background-position: center;">
+                        <div class="sport-card-header">
+                            <div class="sport-icon">
+                                <i class="fas fa-table-tennis"></i>
+                            </div>
+                            <div class="sport-info">
+                                <h4 class="text-white">🎾 Tennis</h4>
+                                <span class=" sport-subtitle text-white-50">Wimbledon • US Open</span>
+                            </div>
+                            <div class="sport-stats">
+                                <span class="live-indicator">🔴 1 Live</span>
+                            </div>
+                        </div>
+                        <div class="sport-card-content">
+                            <div class="news-item">
+                                <div class="news-meta">
+                                    <span class="badge bg-success">WIMBLEDON</span>
+                                    <small class="text-muted">30 minutes ago</small>
+                                </div>
+                                <h6>Djokovic Reaches Quarter-Finals</h6>
+                                <p>Serbian champion defeats Rublev in straight sets to advance at All England Club.</p>
+                            </div>
+                            <div class="news-item">
+                                <div class="news-meta">
+                                    <span class="badge bg-success text-white">RANKING</span>
+                                    <small class="text-muted">2 hours ago</small>
+                                </div>
+                                <h6>Swiatek Maintains World No. 1</h6>
+                                <p>Polish star extends her lead at the top of WTA rankings with consistent performances.</p>
+                            </div>
+                        </div>
+                        <div class="sport-card-footer">
+                            <button class="btn btn-primary btn-sm">View All Tennis News</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 mb-4">
+                    <div class="enhanced-sports-card fade-in" data-sport="olympics" style="animation-delay: 0.4s; background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=400&q=80'); background-size: cover; background-position: center;">
+                        <div class="sport-card-header">
+                            <div class="sport-icon">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <div class="sport-info">
+                                <h4 class="text-white">🏅 Olympics</h4>
+                                <span class="sport-subtitle text-white-50">Paris 2024 • Swimming • Athletics</span>
+                            </div>
+                            <div class="sport-stats">
+                                <span class="live-indicator">🔴 5 Live</span>
+                            </div>
+                        </div>
+                        <div class="sport-card-content">
+                            <div class="news-item">
+                                <div class="news-meta">
+                                    <span class="badge bg-success text-white">RECORD</span>
+                                    <small class="text-muted">1 hour ago</small>
+                                </div>
+                                <h6>Ledecky Sets New World Record</h6>
+                                <p>American swimmer breaks 1500m freestyle record at Olympic trials in Indianapolis.</p>
+                            </div>
+                            <div class="news-item">
+                                <div class="news-meta">
+                                    <span class="badge bg-success">PARIS 2024</span>
+                                    <small class="text-muted">3 hours ago</small>
+                                </div>
+                                <h6>Olympic Village Opens to Athletes</h6>
+                                <p>Paris 2024 organizers welcome first wave of competitors to state-of-the-art facilities.</p>
+                            </div>
+                        </div>
+                        <div class="sport-card-footer">
+                            <button class="btn btn-primary btn-sm">View All Olympic News</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Sports News -->
+    <section class="trending-sports py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">🔥 Trending in Sports</h2>
+                <p class="lead text-muted">Most popular stories right now</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="trending-main-story slide-left">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=400&q=80" alt="Champions League Final" class="img-fluid rounded">
+                            <div class="story-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-4" style="background: linear-gradient(transparent, rgba(0,0,0,0.8));">
+                                <span class="badge bg-danger mb-2 align-self-start">🔴 LIVE NOW</span>
+                                <h3 class="text-white">Champions League Final: The Match of the Century</h3>
+                                <p class="text-white-50">Two European giants clash in what promises to be an unforgettable final at Wembley Stadium.</p>
+                                <button class="btn btn-light align-self-start">📺 Watch Live Coverage</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="trending-sidebar slide-right">
+                        <h5 class="mb-4">📈 Trending Now</h5>
+                        <div class="trending-item">
+                            <div class="trending-rank">1</div>
+                            <div class="trending-content">
+                                <h6>Messi's World Cup Legacy</h6>
+                                <small class="text-muted">2.5M views</small>
+                            </div>
+                        </div>
+                        <div class="trending-item">
+                            <div class="trending-rank">2</div>
+                            <div class="trending-content">
+                                <h6>NBA Draft Predictions</h6>
+                                <small class="text-muted">1.8M views</small>
+                            </div>
+                        </div>
+                        <div class="trending-item">
+                            <div class="trending-rank">3</div>
+                            <div class="trending-content">
+                                <h6>Wimbledon Upsets</h6>
+                                <small class="text-muted">1.2M views</small>
+                            </div>
+                        </div>
+                        <div class="trending-item">
+                            <div class="trending-rank">4</div>
+                            <div class="trending-content">
+                                <h6>Olympic Records Broken</h6>
+                                <small class="text-muted">980K views</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports Video Highlights -->
+    <section class="sports-videos py-5" style="background: linear-gradient(135deg, #0F172A 0%, #000000 100%);">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title text-white">🎬 Video Highlights</h2>
+                <p class="lead text-white-50">Catch up on the best moments</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="video-card fade-in" style="animation-delay: 0.1s;">
+                        <div class="video-thumbnail position-relative">
+                            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=225&q=80" alt="Football Goals Video" class="img-fluid rounded">
+                            <div class="play-button position-absolute top-50 start-50 translate-middle">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <span class="video-duration position-absolute bottom-0 end-0 m-2 bg-dark text-white px-2 py-1 rounded">2:45</span>
+                        </div>
+                        <div class="video-info">
+                            <h6 class="text-white">⚽ Best Goals of the Week</h6>
+                            <small class="text-white-50">1.2M views • 2 hours ago</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="video-card fade-in" style="animation-delay: 0.2s;">
+                        <div class="video-thumbnail position-relative">
+                            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=225&q=80" alt="NBA Dunks Video" class="img-fluid rounded">
+                            <div class="play-button position-absolute top-50 start-50 translate-middle">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <span class="video-duration position-absolute bottom-0 end-0 m-2 bg-dark text-white px-2 py-1 rounded">3:12</span>
+                        </div>
+                        <div class="video-info">
+                            <h6 class="text-white">🏀 Top NBA Dunks</h6>
+                            <small class="text-white-50">890K views • 4 hours ago</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="video-card fade-in" style="animation-delay: 0.3s;">
+                        <div class="video-thumbnail position-relative">
+                            <img src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=225&q=80" alt="Tennis Aces Video" class="img-fluid rounded">
+                            <div class="play-button position-absolute top-50 start-50 translate-middle">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <span class="video-duration position-absolute bottom-0 end-0 m-2 bg-dark text-white px-2 py-1 rounded">1:58</span>
+                        </div>
+                        <div class="video-info">
+                            <h6 class="text-white">🎾 Wimbledon Aces</h6>
+                            <small class="text-white-50">650K views • 6 hours ago</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Sports News Section -->
+    <section class="latest-sports-news py-5" style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">📰 Latest Sports News</h2>
+                <p class="lead text-muted">Stay updated with the latest developments</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="sports-news-card fade-in" style="animation-delay: 0.1s;">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=250&q=80" alt="Football Transfer News" class="img-fluid rounded-top">
+                            <div class="position-absolute top-0 start-0 m-3">
+                                <span class="badge bg-primary">TRANSFER</span>
+                            </div>
+                        </div>
+                        <div class="card-body bg-white rounded-bottom p-3">
+                            <h6 class="card-title">Messi's Next Chapter: Inter Miami Move Confirmed</h6>
+                            <p class="card-text text-muted small">Argentine superstar joins MLS in groundbreaking deal worth $50 million per year.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">2 hours ago</small>
+                                <small class="text-dark">⚽ Football</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="sports-news-card fade-in" style="animation-delay: 0.2s;">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=250&q=80" alt="NBA Finals" class="img-fluid rounded-top">
+                            <div class="position-absolute top-0 start-0 m-3">
+                                <span class="badge bg-success text-white">FINALS</span>
+                            </div>
+                        </div>
+                        <div class="card-body bg-white rounded-bottom p-3">
+                            <h6 class="card-title">NBA Finals Game 7: Historic Showdown Tonight</h6>
+                            <p class="card-text text-muted small">Denver Nuggets and Miami Heat battle for championship in winner-takes-all finale.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">4 hours ago</small>
+                                <small class="text-dark">🏀 Basketball</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="sports-news-card fade-in" style="animation-delay: 0.3s;">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=250&q=80" alt="Olympic Preparations" class="img-fluid rounded-top">
+                            <div class="position-absolute top-0 start-0 m-3">
+                                <span class="badge bg-success">OLYMPICS</span>
+                            </div>
+                        </div>
+                        <div class="card-body bg-white rounded-bottom p-3">
+                            <h6 class="card-title">Paris 2024: Athletes Arrive at Olympic Village</h6>
+                            <p class="card-text text-muted small">First wave of competitors check into state-of-the-art facilities ahead of Games opening.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">6 hours ago</small>
+                                <small class="text-dark">🏅 Olympics</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="sports-news-card fade-in" style="animation-delay: 0.4s;">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=250&q=80" alt="Wimbledon Championships" class="img-fluid rounded-top">
+                            <div class="position-absolute top-0 start-0 m-3">
+                                <span class="badge bg-success text-white">WIMBLEDON</span>
+                            </div>
+                        </div>
+                        <div class="card-body bg-white rounded-bottom p-3">
+                            <h6 class="card-title">Wimbledon Quarterfinals: Upsets and Surprises</h6>
+                            <p class="card-text text-muted small">Unseeded players make their mark as tennis elite face unexpected challenges at All England Club.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">8 hours ago</small>
+                                <small class="text-dark">🎾 Tennis</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="sports-news-card fade-in" style="animation-delay: 0.5s;">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=250&q=80" alt="Formula 1 Racing" class="img-fluid rounded-top">
+                            <div class="position-absolute top-0 start-0 m-3">
+                                <span class="badge bg-danger">F1</span>
+                            </div>
+                        </div>
+                        <div class="card-body bg-white rounded-bottom p-3">
+                            <h6 class="card-title">Monaco Grand Prix: Verstappen Dominates Practice</h6>
+                            <p class="card-text text-muted small">Red Bull driver sets pace in Monte Carlo as teams prepare for prestigious street circuit race.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">10 hours ago</small>
+                                <small class="text-dark">🏎️ Formula 1</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="sports-news-card fade-in" style="animation-delay: 0.6s;">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=250&q=80" alt="Swimming Championships" class="img-fluid rounded-top">
+                            <div class="position-absolute top-0 start-0 m-3">
+                                <span class="badge bg-danger">SWIMMING</span>
+                            </div>
+                        </div>
+                        <div class="card-body bg-white rounded-bottom p-3">
+                            <h6 class="card-title">World Swimming Championships: Records Fall</h6>
+                            <p class="card-text text-muted small">Multiple world records broken as swimmers gear up for Paris Olympics qualification.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">12 hours ago</small>
+                                <small class="text-dark">🏊 Swimming</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+       <!-- Footer -->
+<footer class="footer-section py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4">
+                <h5 class="footer-title">DNBC</h5>
+                <p>Daily News & Broadcasting Corporation – Your trusted source for global news and information.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook fa-lg"></i></a>
+                    <a href="#"><i class="fab fa-twitter fa-lg"></i></a>
+                    <a href="#"><i class="fab fa-instagram fa-lg"></i></a>
+                    <a href="#"><i class="fab fa-youtube fa-lg"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-2">
+                <h6 class="footer-heading">Quick Links</h6>
+                <ul class="list-unstyled">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="world.html">World News</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-2">
+                <h6 class="footer-heading">More Pages</h6>
+                <ul class="list-unstyled">
+                    <li><a href="business.html">Business</a></li>
+                    <li><a href="cities.html">Top Cities</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4">
+                <h6 class="footer-heading">Contact Information</h6>
+                <p><i class="fas fa-map-marker-alt me-2"></i>DNBC Headquarters, London, UK</p>
+                <p><i class="fas fa-phone me-2"></i>+44 20 1234 5678</p>
+                <p><i class="fas fa-envelope me-2"></i>news@dnbc.com</p>
+            </div>
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="text-center">
+            <p class="footer-bottom">
+                © 2024 DNBC – Daily News & Broadcasting Corporation. All rights reserved.
+            </p>
+        </div>
+    </div>
+</footer>
+
+
+    <button id="back-to-top" class="btn btn-primary back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
